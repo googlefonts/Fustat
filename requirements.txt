@@ -219,7 +219,7 @@ skia-python==144.1
     # via drawbot-skia
 smmap==5.0.3
     # via gitdb
-soupsieve==3.0.4
+soupsieve==4.0
     # via beautifulsoup4
 strictyaml==1.7.3
     # via gftools
